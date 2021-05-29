@@ -1,0 +1,1 @@
+![CoreELEC Logo](https://coreelec.org/images/coreelec_logo_horizontal_black.svg)
