@@ -1,1 +1,1 @@
-![CoreELEC Logo](https://coreelec.org/images/coreelec_logo_horizontal_black.svg)
+![test1](https://user-images.githubusercontent.com/49594656/120080470-af09cf00-c07e-11eb-94d5-05caa50ad881.png)
