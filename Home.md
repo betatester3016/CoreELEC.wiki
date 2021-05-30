@@ -2,7 +2,7 @@
 
 CoreELEC is a 'Just enough OS' Linux distribution for running the Kodi entertainment center application.
 
-CoreELEC provides an efficient solution within a small disk and memory footprint, combined with cutting edge hardware support, to deliver a complete Kodi experience for a broad collection of Amlogic soc S9 devices.
+CoreELEC provides an efficient solution within a small disk and memory footprint, combined with cutting edge hardware support, while delivering a complete [Kodi Entertainment Center](https://kodi.tv/) experience for a large selection of [Amlogic soc S9](https://en.wikipedia.org/wiki/Amlogic) based devices.
 
 Team CoreELEC **officially** supports the following devices:
 
