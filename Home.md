@@ -4,11 +4,11 @@ CoreELEC is a 'Just enough OS' Linux distribution for running the Kodi entertain
 
 CoreELEC provides an efficient solution within a small disk and memory footprint, combined with cutting edge hardware support, to deliver a complete Kodi experience for a broad collection of Amlogic soc S9 devices.
 
-Currently Team CoreELEC officially supports the following models:
+Currently Team CoreELEC **officially** supports the following hardware:
 
    * Khadas VIM3
    * Khadas VIM3L
    * Minix
    * Beelink 
 
-There is also an ever growing [list of devices](https://coreelec.org/dtb/) outside the officially supported platform which have been reported to work with CoreELEC.
+There is also an ever growing [list of **unsupported** devices](https://coreelec.org/dtb/) which have been reported to work with CoreELEC. For these devices there is moderated end user support by the [**CoreELEC User Group Support Forums**](https://discourse.coreelec.org/).
