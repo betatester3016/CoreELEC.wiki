@@ -1,0 +1,1 @@
+Visit us at wiki.coreelec.org
