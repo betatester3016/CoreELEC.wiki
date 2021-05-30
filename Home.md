@@ -11,4 +11,4 @@ Currently Team CoreELEC **officially** supports the following hardware:
    * Minix
    * Beelink 
 
-There is also an ever growing [list of **unsupported** devices](https://coreelec.org/dtb/) which have been reported to work with CoreELEC. For these devices there is moderated end user support by the [**CoreELEC User Group Support Forums**](https://discourse.coreelec.org/).
+There is also an ever growing [list of **unsupported** devices](https://coreelec.org/dtb/) which have been reported to work with CoreELEC. For these devices there is moderated end user support by the [**CoreELEC User Group Support Forums**](https://discourse.coreelec.org/), of which this Wiki is part.
