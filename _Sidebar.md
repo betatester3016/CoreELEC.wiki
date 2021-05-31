@@ -1,5 +1,0 @@
-- list 1
-  - sub 1
-  - sub 2
-- list 2
-- list 3
