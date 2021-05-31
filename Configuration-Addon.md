@@ -1,13 +1,14 @@
+
 Configuration Addon
 
 <details>
 <summary>System</summary>
 <br>
-  Identification <br>
-  Keyboard <br>
-  PIN Lock <br>
-  Backup <br>
-  Reset to Defaults <br>
+    - Identification <br>
+    - Keyboard <br>
+    - PIN Lock <br>
+    - Backup <br>
+    - Reset to Defaults <br>
 </details>
 
 <details>
