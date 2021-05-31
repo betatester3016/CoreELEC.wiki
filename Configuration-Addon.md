@@ -10,11 +10,15 @@
     - Reset to Defaults <br>
 </details>
 
+----
+
 <details>
 <summary>Updates</summary>
 <br>
   OS Updates
 </details>
+
+----
 
 <details>
 <summary>Network</summary>
@@ -26,11 +30,15 @@ Wired Networks
 NTP Servers
 </details>
 
+----
+
 <details>
 <summary>Connections</summary>
 <br>
   Connections
 </details>
+
+----
 
 <details>
 <summary>Services</summary>
@@ -40,11 +48,15 @@ NTP Servers
   SSH
 </details>
 
+----
+
 <details>
 <summary>Bluetooth</summary>
 <br>
    Bluetooth
 </details>
+
+----
 
 <details>
 <summary>Hardware</summary>
@@ -54,6 +66,7 @@ NTP Servers
   Device Tree
 </details>
 
+----
 
 <details>
 <summary>About</summary>
