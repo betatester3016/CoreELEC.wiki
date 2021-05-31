@@ -1,6 +1,6 @@
 Configuration Addon
 
-<details open>
+<details>
 <summary>System</summary>
 <br>
   Identification <br>
@@ -10,13 +10,13 @@ Configuration Addon
   Reset to Defaults <br>
 </details>
 
-<details open>
+<details>
 <summary>Updates</summary>
 <br>
   OS Updates
 </details>
 
-<details open>
+<details>
 <summary>Network</summary>
 <br>
 Wireless Networks
@@ -26,13 +26,13 @@ Wired Networks
 NTP Servers
 </details>
 
-<details open>
+<details>
 <summary>Connections</summary>
 <br>
   Connections
 </details>
 
-<details open>
+<details>
 <summary>Services</summary>
 <br>
   Samba
@@ -40,13 +40,13 @@ NTP Servers
   SSH
 </details>
 
-<details open>
+<details>
 <summary>Bluetooth</summary>
 <br>
    Bluetooth
 </details>
 
-<details open>
+<details>
 <summary>Hardware</summary>
 <br>
   Power
@@ -55,7 +55,7 @@ NTP Servers
 </details>
 
 
-<details open>
+<details>
 <summary>About</summary>
 <br>
   About
