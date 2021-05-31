@@ -1,0 +1,4 @@
+Configuration Addon
+
+- System
+- About
