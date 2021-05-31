@@ -1,34 +1,62 @@
 Configuration Addon
 
-- System
+<details open>
+<summary>System</summary>
+<br>
+  Identification <br>
+  Keyboard <br>
+  PIN Lock <br>
+  Backup <br>
+  Reset to Defaults <br>
+</details>
 
-  - Identification
-  - Keyboard
-  - PIN Lock
-  - Backup
-  - Reset to Defaults
+<details open>
+<summary>Updates</summary>
+<br>
+  OS Updates
+</details>
 
-- Updates
-  
-  - OS Updates
+<details open>
+<summary>Network</summary>
+<br>
+Wireless Networks
+<br>
+Wired Networks
+<br>
+NTP Servers
+</details>
 
-- Network
-  
-  - Wireless Networks
-  - Wired Networks
-  - NTP Servers
+<details open>
+<summary>Connections</summary>
+<br>
+  Connections
+</details>
 
-- Connections
+<details open>
+<summary>Services</summary>
+<br>
+  Samba
+<br>
+  SSH
+</details>
 
-- Services
+<details open>
+<summary>Bluetooth</summary>
+<br>
+   Bluetooth
+</details>
 
-  - Samba
-  - SSH
+<details open>
+<summary>Hardware</summary>
+<br>
+  Power
+<br>
+  Device Tree
+</details>
 
-- Bluetooth
 
-- Hardware
-  
-  - Power
-  - Device Tree
-  - About
+<details open>
+<summary>About</summary>
+<br>
+  About
+</details>
