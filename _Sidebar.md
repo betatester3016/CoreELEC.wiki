@@ -1,5 +1,5 @@
-<details open>
-<summary>Want to ruin the surprise?</summary>
-<br>
-Well, you asked for it!
-</details>
+- list 1
+  - sub 1
+  - sub 2
+- list 2
+- list 3
