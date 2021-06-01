@@ -20,4 +20,23 @@ The System Name is visible on a shared network.
 
 <!---> end <--->
 
+<!---> begin <--->
+<ul>
+<details>
+<summary> Keyboard </summary>
+<ul>
+<li> BusyBox Console Keyboard Layout <br>
+     Default: US <br>
+
+```
+Use this option to change the keyboard layout
+```
+
+</li>    
+</ul>
+</ul>
+</details>
+
+<!---> end <--->
+
 </details>
