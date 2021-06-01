@@ -1,11 +1,12 @@
 ![CoreELEC Configuration](https://user-images.githubusercontent.com/49594656/120260413-7b37d080-c25b-11eb-888f-b1a7acc1468e.png)
 
+<!---> ## SYSTEM ######################################################### <--->
+
 <details>
 <summary>System</summary>
-
 <!---> begin <--->
 <ul>
-<li> Identification</li>
+<li> Identification </li>
 <ul>
 <li> System Name <br>
      Default: CoreELEC <br>
@@ -13,6 +14,7 @@
 ```
 A System Name is an identifier that is given to a device. The System Name is visible on a shared network.
 ```
+
 </li>     
 </ul>
 </ul>
@@ -20,7 +22,7 @@ A System Name is an identifier that is given to a device. The System Name is vis
 
 <!---> begin <--->
 <ul>
-<li> Keyboard</li>
+<li> Keyboard </li>
 <ul>
 <li> BusyBox Console Keyboard Layout <br>
      Default: US <br>
@@ -28,16 +30,15 @@ A System Name is an identifier that is given to a device. The System Name is vis
 ```
 Use this option to change the keyboard layout
 ```
+
 </li>     
 </ul>
 </ul>
 <!---> end <--->
 
 <!---> begin <--->
-
-<!---> begin <--->
 <ul>
-<li> PIN Lock</li>
+<li> PIN Lock </li>
 <ul>
 <li> Enable CoreELEC Settings PIN Lock <br>
      Default: Off <br>
@@ -45,6 +46,7 @@ Use this option to change the keyboard layout
 ```
 Protect the CoreELEC Configuration Addon with a 4 digit PIN code.
 ```
+
 </li>
 <li> Change CoreELEC Settings PIN Lock <br>
      Info: This setting only appears after PIN lock has been enabled.
@@ -52,6 +54,7 @@ Protect the CoreELEC Configuration Addon with a 4 digit PIN code.
 ```
 Change the 4 digit PIN code.
 ```
+
 </li>     
 </ul>
 </ul>
@@ -66,12 +69,14 @@ Change the 4 digit PIN code.
 ```
 Use this option to create a complete backup of Kodi, including all settings, addons and credentials.
 ```
+
 </li>
 <li> Restore Backup <br>
 
 ```
 Restore a previously created backup.
 ```
+
 </li>     
 </ul>
 </ul>
@@ -86,12 +91,14 @@ Restore a previously created backup.
 ```
 Kodi will be reset to defaults, but all the programs and files will remain.
 ```
+
 </li>
 <li> Reset CoreELEC to defaults <br>
 
 ```
 Start over from fresh. Everything will be erased.
 ```
+
 </li>     
 </ul>
 </ul>
@@ -106,6 +113,7 @@ Start over from fresh. Everything will be erased.
 ```
 Create and share troubleshooting logs.
 ```
+
 </li>
 <li> Upload latest Kodi crash log and configs, and view the short url <br>
 
@@ -118,19 +126,21 @@ Create and share troubleshooting logs.
 ```
 Create and share troubleshooting logs.
 ```
+
 </li>         
 </ul>
 </ul>
 <!---> end <--->
+
 </details>
 
-<!---> ################################################################### <--->
+<!---> ## UPDATES ######################################################## <--->
 
 <details>
-<summary>Updates</summary>
+<summary> Updates </summary>
 <!---> begin <--->
 <ul>
-<li> OS Updates</li>
+<li> OS Updates </li>
 <ul>
 <li> Automatic Updates <br>
      Default: auto <br>
@@ -166,15 +176,28 @@ Update CoreELEC to the next stable version.
 
 </details>
 
-<!---> ################################################################### <--->
+<!---> ## NETWORK ######################################################## <--->
 
 <details>
-<summary>Network</summary>
+<summary> Network </summary>
 
 <!---> begin <--->
 <ul>
-<li> Wireless Networks</li>
+<li> Wireless Networks </li>
+</ul>
 <ul>
+<li> NTP Servers </li>
+</ul>
+<ul>
+<li> Advanced Network Settings </li>
+</ul>
 </ul>
 <!---> end <--->
 </details>
+
+<!---> ## CONNECTIONS #################################################### <--->
+<!---> ## SERVICES ####################################################### <--->
+<!---> ## BLUETOOTH ###################################################### <--->
+<!---> ## HARDWARE ####################################################### <--->
+<!---> ## ABOUT ########################################################## <--->
+
