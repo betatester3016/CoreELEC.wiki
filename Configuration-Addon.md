@@ -33,6 +33,100 @@ Use this option to change the keyboard layout
 
 <!---> begin <--->
 
+<!---> begin <--->
+<ul>
+<li> PIN Lock</li>
+<ul>
+<li> Enable CoreELEC Settings PIN Lock <br>
+     Default: Off <br>
 
+```
+Protect the CoreELEC Configuration Addon with a 4 digit PIN code.
+```
+</li>
+<li> Change CoreELEC Settings PIN Lock <br>
+     Info: This setting only appears after PIN lock has been enabled.
 
+```
+Change the 4 digit PIN code.
+```
+</li>     
+</ul>
+</ul>
+<!---> end <--->
+
+<!---> begin <--->
+<ul>
+<li> Backup </li>
+<ul>
+<li> Create System and Kodi Backup <br>
+
+```
+Use this option to create a complete backup of Kodi, including all settings, addons and credentials.
+```
+</li>
+<li> Restore Backup <br>
+
+```
+Restore a previously created backup.
+```
+</li>     
+</ul>
+</ul>
+<!---> end <--->
+
+<!---> begin <--->
+<ul>
+<li> Reset to Defaults </li>
+<ul>
+<li> Reset System Settings to defaults <br>
+
+```
+Kodi will be reset to defaults, but all the programs and files will remain.
+```
+</li>
+<li> Reset CoreELEC to defaults <br>
+
+```
+Start over from fresh. Everything will be erased.
+```
+</li>     
+</ul>
+</ul>
+<!---> end <--->
+
+<!---> begin <--->
+<ul>
+<li> Submit Log </li>
+<ul>
+<li> Upload latest Kodi log and configs, and view the short url <br>
+
+```
+Create and share troubleshooting logs.
+```
+</li>
+<li> Upload latest Kodi crash log and configs, and view the short url <br>
+
+```
+Create and share troubleshooting logs.
+```
+</li> 
+<li> Upload configs and other debug info without logs, and view the short url <br>
+
+```
+Create and share troubleshooting logs.
+```
+</li>         
+</ul>
+</ul>
+<!---> end <--->
 </details>
+
+
+
+<details>
+<summary>Updates</summary>
+<br>
+  OS Updates
+</details>
+
