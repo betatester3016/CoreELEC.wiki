@@ -154,7 +154,7 @@ Turn automatic updates ON or OFF
      Default: ON <br>
 
 ```
-Used to collect statistics.
+Information stored:  data to determine how many active installations of our Operating system we have. Additionally determine and store the Country of each request using a local GeoIP database and the current date and time (unixtime). No other data, especially no personal data nor data that could identify for example IP or MAC addresses along with it.
 ```
 </li>
 <li> Show Update Notifications <br>
