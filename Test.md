@@ -74,3 +74,25 @@ Change the 4 digit PIN code.
 </details>
 
 <!---> end system <--->
+
+<details><summary> Some other TAB </summary>
+<br>
+<ul>
+<!---> begin identification<--->
+<details><summary> Identification </summary>
+<br>
+<ul>
+<li> System Name <br>
+     Default: CoreELEC <br>
+<br>
+
+```
+A System Name is an identifier that is given to a device.
+The System Name is visible on a shared network.
+```
+
+</li>     
+</ul>
+</ul>
+<!---> end identification<--->
+</details>
