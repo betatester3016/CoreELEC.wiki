@@ -1,3 +1,5 @@
+![CoreELEC Configuration](https://user-images.githubusercontent.com/49594656/120260413-7b37d080-c25b-11eb-888f-b1a7acc1468e.png)
+
 <details>
 <summary>System</summary>
 
