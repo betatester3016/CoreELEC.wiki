@@ -141,7 +141,7 @@ Turn automatic updates ON or OFF
      Default: ON <br>
 
 ```
-Used to collect non-personal data
+Used to collect statistics.
 ```
 </li>
 <li> Show Update Notifications <br>
