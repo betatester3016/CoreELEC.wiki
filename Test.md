@@ -2,7 +2,8 @@
 <summary>System</summary>
 <!---> begin <--->
 <ul>
-<li> Identification </li>
+<details>
+<summary> Identification </summary>
 <ul>
 <li> System Name <br>
      Default: CoreELEC <br>
@@ -15,5 +16,8 @@ The System Name is visible on a shared network.
 </li>     
 </ul>
 </ul>
+</details>
+
 <!---> end <--->
+
 </details>
