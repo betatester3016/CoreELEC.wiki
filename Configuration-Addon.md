@@ -12,7 +12,7 @@
      Default: CoreELEC <br>
 
 ```
-A System Name is an identifier that is given to a device. <br>
+A System Name is an identifier that is given to a device.
 The System Name is visible on a shared network.
 ```
 
