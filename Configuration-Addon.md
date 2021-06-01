@@ -1,75 +1,38 @@
-![screenshot00001](https://user-images.githubusercontent.com/49594656/120215894-e81b7e00-c1fb-11eb-835d-a2d96c313ea2.png)
-
 <details>
 <summary>System</summary>
-<br>
-    - Identification <br>
-    - Keyboard <br>
-    - PIN Lock <br>
-    - Backup <br>
-    - Reset to Defaults <br>
-</details>
 
-----
+<!---> begin <--->
+<ul>
+<li> Identification</li>
+<ul>
+<li> System Name <br>
+     Default: CoreELEC <br>
 
-<details>
-<summary>Updates</summary>
-<br>
-  OS Updates
-</details>
+```
+A System Name is an identifier that is given to a device. The System Name is visible on a shared network.
+```
+</li>     
+</ul>
+</ul>
+<!---> end <--->
 
-----
+<!---> begin <--->
+<ul>
+<li> Keyboard</li>
+<ul>
+<li> BusyBox Console Keyboard Layout <br>
+     Default: US <br>
 
-<details>
-<summary>Network</summary>
-<br>
-Wireless Networks
-<br>
-Wired Networks
-<br>
-NTP Servers
-</details>
+```
+Use this option to change the keyboard layout
+```
+</li>     
+</ul>
+</ul>
+<!---> end <--->
 
-----
+<!---> begin <--->
 
-<details>
-<summary>Connections</summary>
-<br>
-  Connections
-</details>
 
-----
 
-<details>
-<summary>Services</summary>
-<br>
-  Samba
-<br>
-  SSH
-</details>
-
-----
-
-<details>
-<summary>Bluetooth</summary>
-<br>
-   Bluetooth
-</details>
-
-----
-
-<details>
-<summary>Hardware</summary>
-<br>
-  Power
-<br>
-  Device Tree
-</details>
-
-----
-
-<details>
-<summary>About</summary>
-<br>
-  About
 </details>
