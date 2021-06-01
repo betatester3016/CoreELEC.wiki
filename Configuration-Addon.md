@@ -124,7 +124,6 @@ Create and share troubleshooting logs.
 
 <!---> ################################################################### <--->
 
-<details>
 <summary>Updates</summary>
 <!---> begin <--->
 <ul>
@@ -164,3 +163,8 @@ Update CoreELEC to the next stable version.
 
 </details>
 
+<!---> ################################################################### <--->
+
+<details>
+<summary>Network</summary>
+<details>
