@@ -122,11 +122,45 @@ Create and share troubleshooting logs.
 <!---> end <--->
 </details>
 
-
+<!---> ################################################################### <--->
 
 <details>
 <summary>Updates</summary>
-<br>
-  OS Updates
+<!---> begin <--->
+<ul>
+<li> OS Updates</li>
+<ul>
+<li> Automatic Updates <br>
+     Default: auto <br>
+
+```
+Turn automatic updates ON or OFF
+```
+</li> 
+<li> Submit Statistics <br>
+     Default: ON <br>
+
+```
+Used to collect non-personal data
+```
+</li>
+<li> Show Update Notifications <br>
+     Default: ON <br>
+
+```
+Turn Update Notifications ON or OFF
+```
+</li>     
+<li> Update To Next Stable <br>
+     Default: OFF <br>
+
+```
+Update CoreELEC to the next stable version.
+```
+</li>     
+</ul>
+</ul>
+<!---> end <--->
+
 </details>
 
