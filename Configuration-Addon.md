@@ -12,7 +12,8 @@
      Default: CoreELEC <br>
 
 ```
-A System Name is an identifier that is given to a device. The System Name is visible on a shared network.
+A System Name is an identifier that is given to a device. <br>
+The System Name is visible on a shared network.
 ```
 
 </li>     
@@ -41,7 +42,7 @@ Use this option to change the keyboard layout
 <li> PIN Lock </li>
 <ul>
 <li> Enable CoreELEC Settings PIN Lock <br>
-     Default: Off <br>
+     Default: OFF <br>
 
 ```
 Protect the CoreELEC Configuration Addon with a 4 digit PIN code.
@@ -143,7 +144,7 @@ Create and share troubleshooting logs.
 <li> OS Updates </li>
 <ul>
 <li> Automatic Updates <br>
-     Default: auto <br>
+     Default: AUTO <br>
 
 ```
 Turn automatic updates ON or OFF
