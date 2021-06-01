@@ -155,10 +155,10 @@ Turn automatic updates ON or OFF
 
 ```
 Information collected: 
-  
-  - the amount of devices that have CoreELEC installed (statistical).
-  - the country of each request with the current date and time (statistical). 
 
+CoreELEC Version, CPU Architecture, Device Type, Device Tree, Country, Unixtime, together with a unique random identifier.
+eq: 8.95.0, arm, S905, gxl_p281_2g, United Kingdom, 1535529273, e15a2a08f81aa0912f5b10b55b850c6a
+  
 No other data are collected.
 ```
 </li>
