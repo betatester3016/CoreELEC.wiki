@@ -1,4 +1,4 @@
-## collapsible markdown?
+## collapsible markdown test
 
 <details><summary> System </summary>
 <ul>
@@ -16,10 +16,10 @@ The System Name is visible on a shared network.
 </li>     
 </ul>
 </ul>
-<ul>
 <!---> end identification<--->
 
 <!---> begin keyboard <--->
+<ul>
 <details><summary> Keyboard </summary>
 <ul>
 <li> BusyBox Console Keyboard Layout <br>
@@ -35,6 +35,7 @@ Use this option to change the keyboard layout
 <!---> end keyboard <--->
 
 <!---> begin pin lock <--->
+<ul>
 <details><summary> PIN Lock </summary>
 <ul>
 <li> Enable CoreELEC Settings PIN Lock <br>
