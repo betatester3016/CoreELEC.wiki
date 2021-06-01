@@ -168,4 +168,11 @@ Update CoreELEC to the next stable version.
 
 <details>
 <summary>Network</summary>
+
+<!---> begin <--->
+<ul>
+<li> Wireless Networks</li>
+<ul>
+</ul>
+<!---> end <--->
 </details>
