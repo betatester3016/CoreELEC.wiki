@@ -25,7 +25,7 @@ Requirements:
 
 ## Creating boot media
 
-Use the [CoreELEC Download Helper](https://coreelec.org/#download) to download the desired CoreELEC Edition (Stable, Nightly or Legacy) to a personal computer, then use the **image writing software** to **create a bootable (μ)SD card / USB Flash Drive** (boot media):
+Use the [CoreELEC Download Helper](https://coreelec.org/#download) to download the desired CoreELEC Edition (Stable, Nightly or Legacy) onto a personal computer, then use the **image writing software** to **create a bootable (μ)SD card / USB Flash Drive** (boot media):
 
 ![image](https://user-images.githubusercontent.com/49594656/122330410-c0fdc580-cef8-11eb-9798-3689ca9487ea.png)
 
@@ -33,11 +33,11 @@ Once completed, the (μ)SD card / USB Flash Drive capacity should show 512MB. **
 
 ## Device tree
 
-Browse to the **device_trees** folder from the boot media, and copy the **.dtb image file** for the device CoreELEC will be running on to the main (root) folder of the (μ)SD card / USB Flash Drive, then **rename it** to **dtb.img**
+Browse to the **device_trees** folder from the boot media, and copy the **.dtb image file** for the device CoreELEC will be running onto the main (root) folder of the (μ)SD card / USB Flash Drive, then **rename it** to **dtb.img**
 
 ![image](https://user-images.githubusercontent.com/49594656/122331599-b7755d00-cefa-11eb-8225-6b0e532ae04f.png)
 
-If required, copy the corresponding [remote configuraton file](https://github.com/CoreELEC/remotes) to the main (root) folder of the boot media.
+If required, copy the corresponding [remote configuraton file](https://github.com/CoreELEC/remotes) onto the main (root) folder of the boot media.
 
 ## Booting CoreELEC
 
