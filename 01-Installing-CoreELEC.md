@@ -10,7 +10,7 @@ Officially supported devices are covered in a different [section](https://github
 
 ## Preparation
 
-Use the [CoreELEC Download Helper](https://coreelec.org/#download) to obtain the desired CoreELEC Edition (Stable, Nightly or Legacy), and use the following tools to create a bootable (μ)SD card / USB Flash Drive (boot media):
+Use the [CoreELEC Download Helper](https://coreelec.org/#download) to obtain the desired CoreELEC Edition (Stable, Nightly or Legacy), and any of the following free to use tools, to create a bootable (μ)SD card / USB Flash Drive (boot media):
 
 | Application | Linux | Mac | Windows |
 |:----|:----:|:----:|:----:| 
