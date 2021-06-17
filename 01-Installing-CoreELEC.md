@@ -57,8 +57,8 @@ To boot CoreELEC for the first time, one the following techniques can be used:
 
 **SBC**
 
-* Khadas VIM: insert boot media and start in [Upgrade Mode](https://docs.khadas.com/vim3/HowtoBootIntoUpgradeMode.html). The device should now boot into CoreELEC.
-* Odroid: insert boot media, unplug eMMC, then power on. The device should now boot into CoreELEC.
+* **Khadas VIM**: insert boot media and start in [Upgrade Mode](https://docs.khadas.com/vim3/HowtoBootIntoUpgradeMode.html). The device should now boot into CoreELEC.
+* **Odroid**: insert boot media, unplug eMMC, then power on. The device should now boot into CoreELEC.
 
 
 ## Notes
