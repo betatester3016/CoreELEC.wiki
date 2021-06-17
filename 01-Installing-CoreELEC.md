@@ -26,7 +26,7 @@ Extract the downloaded
 
 Prepare a [Class 10](https://www.sdcard.org/developers/sd-standard-overview/speed-class/) (USH 1/V 10) or better (μ)SD card or USB Flash Drive by using the image writing software to create a bootable CoreELEC media on (μ)SD card / USB Flash Drive.
 
-![image](https://user-images.githubusercontent.com/49594656/122327442-7ded2380-cef3-11eb-8f1a-2565f48f5a3b.png)
+![image](https://user-images.githubusercontent.com/49594656/122330410-c0fdc580-cef8-11eb-9798-3689ca9487ea.png)
 
 Once completed, the (μ)SD card / USB Flash Drive capacity should show as 512MB. The remainder of the drive will be initialized during first boot as storage partition for CoreELEC user data.
 
