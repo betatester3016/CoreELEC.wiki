@@ -1,8 +1,10 @@
 ## Basic troubleshooting steps
 
-Before reaching out to our support forum, **first try to reproduce the error with a fresh installation on external media**.
+CoreELEC has the ability to **boot from external media**, which makes this option ideal for troubleshooting.
 
-If the issue is not solved by a clean install, follow this guide to retrieve a debug log of the system:
+Before reaching out to the [CoreELEC User Forums](https://discourse.coreelec.org/), **try first to reproduce the issue with a fresh installation on external media**.
+
+If the issue is not solved by a clean install, please follow this guide to retrieve a debug log of the system:
 
 * Enable debug logging in Kodi settings
 
@@ -10,7 +12,7 @@ If the issue is not solved by a clean install, follow this guide to retrieve a d
 
 * reboot the device
 * reproduce the issue
-* proceed to the steps below:
+* proceed with the steps below:
 
 Go to: Settings / CoreELEC / System
 
