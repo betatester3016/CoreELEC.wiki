@@ -10,29 +10,29 @@ Officially supported devices are covered in a different [section](https://github
 
 ## Preparation
 
-Use the [CoreELEC Download Helper](https://coreelec.org/#download) to obtain the desired CoreELEC Edition (Stable, Nightly or Legacy), and any of the following free to use tools, to create a bootable (μ)SD card / USB Flash Drive (boot media):
+Use the [CoreELEC Download Helper](https://coreelec.org/#download) to obtain the desired CoreELEC Edition (Stable, Nightly or Legacy), and any of the following free to use tools, to **create a bootable (μ)SD card / USB Flash Drive** (boot media):
 
-| Application | Linux | Mac | Windows |
-|:----|:----:|:----:|:----:| 
-| [LibreELEC USB-SD Creator](https://libreelec.tv/2016/08/usb-sd-creator/) | X | X | X |
-| [UNetbootin](https://unetbootin.github.io/) | X | X | X |
-| [USBImager](https://gitlab.com/bztsrc/usbimager/-/tree/master) | X | X | X |
-| [Rufus](https://rufus.ie) | | | X |
-| [7-Zip](https://www.7-zip.org/download.html ) | X | X | X |
+| Application | Function | Linux | Mac | Windows |
+|:----|:----:|:----:|:----:|:----:| 
+| [LibreELEC USB-SD Creator](https://libreelec.tv/2016/08/usb-sd-creator/) | Bootable Media Creator | X | X | X |
+| [UNetbootin](https://unetbootin.github.io/) | Bootable Media Creator | X | X | X |
+| [USBImager](https://gitlab.com/bztsrc/usbimager/-/tree/master) | Bootable Media Creator | X | X | X |
+| [Rufus](https://rufus.ie) | Bootable Media Creator | | | X |
+| [7-Zip](https://www.7-zip.org/download.html ) | Arhive Manager | X | X | X |
 
 ## Creating a boot media
 
-Prepare a [Class 10](https://www.sdcard.org/developers/sd-standard-overview/speed-class/) (USH 1/V 10) or better (μ)SD card or USB Flash Drive by using the image writing software to create a bootable CoreELEC media on (μ)SD card / USB Flash Drive.
+Prepare a [Class 10](https://www.sdcard.org/developers/sd-standard-overview/speed-class/) (USH 1/V 10) or better (μ)SD card or USB Flash Drive by using the **image writing software** to create a bootable CoreELEC media on (μ)SD card / USB Flash Drive.
 
 ![image](https://user-images.githubusercontent.com/49594656/122330410-c0fdc580-cef8-11eb-9798-3689ca9487ea.png)
 
-Once completed, the (μ)SD card / USB Flash Drive capacity should show as 512MB. The remainder of the drive will be initialized during first boot as storage partition for CoreELEC user data.
+Once completed, the (μ)SD card / USB Flash Drive capacity should show as 512MB. **The remainder of the drive** will be initialized during first boot as storage partition for CoreELEC user data.
 
 ## Device tree
 
 ![image](https://user-images.githubusercontent.com/49594656/122331599-b7755d00-cefa-11eb-8225-6b0e532ae04f.png)
 
-Browse to the Device Trees folder from the boot media, and copy the .dtb image file for the device CoreELEC will be running on to the the main (root) folder of the (μ)SD card / USB Flash Drive, then rename it to dtb.img
+Browse to the **device_trees** folder from the boot media, and copy the **.dtb image file** for the device CoreELEC will be running on to the the main (root) folder of the (μ)SD card / USB Flash Drive, then **rename it** to **dtb.img**
 
 
 ## Booting CoreELEC
