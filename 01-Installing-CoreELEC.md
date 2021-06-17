@@ -30,9 +30,6 @@ Use the downloaded image writing software to burn the downloaded CoreELEC image 
 
 Once completed, the (μ)SD card / USB Flash Drive capacity should show as 512MB. The remainder of the drive will be initialized during first boot as storage partition for CoreELEC user data.
 
-NOTE: On some devices, only 1 USB slot allows for booting the device. Try each USB slot to find a working one.<p />
-      Some devices are unable to boot from a USB drive.
-
 ## Device tree
 
 Browse to the Device Trees folder from the boot media, and copy the .dtb image file for the device CoreELEC will be running on to the the main (root) folder of the (μ)SD card / USB Flash Drive, then rename it to dtb.img
@@ -52,7 +49,11 @@ To boot CoreELEC for the first time, one the following techniques can be used:
 * Recovery method #02: if the device has an "Update" app pre-installed, open it, insert boot media, and choose any ZIP file in the app for update. The device should now boot into CoreELEC.
 * Recovery method #03: enable [ADB](https://support.honeywellaidc.com/s/article/How-to-use-adb-over-TCPIP-connect) and issue `adb reboot update`, followed by [Enter].
 
-NOTE: on certain devices only one method is possible, so please try each method before seeking support.
+## Notes
+
+* on certain devices only one method is possible, so please try each method before seeking support.
+* on some devices, only 1 USB slot allows for booting the device. Try each USB slot to find a working one.
+* some devices only boot from (μ)SD card while others prefer a USB Flash Drive.
 
 ## Supported Devices
 
