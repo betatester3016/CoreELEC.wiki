@@ -12,23 +12,19 @@ If the issue is not solved by a clean instal, follow this guide to retrieve a de
 * reproduce the issue
 * proceed to the steps below:
 
+Go to: Settings / CoreELEC / System
+
+![logs](https://user-images.githubusercontent.com/49594656/122452415-da415900-cf6e-11eb-9969-def33f1cd145.png)
 
 
-Settings
-CoreELEC
-System
-Upload latest ...
+A link to http://ix.io will be generated, containing the debug information of the device. Please post this link requesting support.
 
+## Other debug information
 
-
-You will get a http://ix.io 74 URL with your debug information of the device.
-Please post this URL when requesting support.
-
-Other debug information:
 Sometimes other debug information are needed like dmesg.
 
 Open a SSH connection to your device and enter:
 
       dmesg | paste
 
-You will receive a http://ix.io 75 URL as result what you can use to request support.
+A link will be created which can be useed when requesting support.
