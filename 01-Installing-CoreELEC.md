@@ -63,7 +63,7 @@ To boot CoreELEC for the first time, one the following techniques can be used:
 ## Notes
 
 * on certain devices only one method is possible. Please try each method before seeking support.
-* on some devices, only 1 USB slot allows for booting the device. Try each USB slot to find a working one.
+* on some devices, only 1 USB slot allows for booting the device. Please try each USB slot before seeking support.
 * some devices only boot from (μ)SD card while others prefer a USB Flash Drive.
 
 ## Next steps
