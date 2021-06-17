@@ -18,7 +18,7 @@ Go to: Settings / CoreELEC / System
 
 ![logs](https://user-images.githubusercontent.com/49594656/122453578-24770a00-cf70-11eb-8e75-2e7a6a1da608.png)
 
-A link to http://ix.io will be generated, containing the debug information of the device. Please post this link requesting support.
+A link to http://ix.io will be generated, containing the debug information of the device. Please post this link when asking for support.
 
 ## Other debug information
 
