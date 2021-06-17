@@ -10,4 +10,4 @@ While CoreELEC **officially** only supports the following devices:
    * Minix
    * Beelink 
 
-there is also an ever growing selection of [**Amlogic soc S905Xn**](https://coreelec.org/dtb/) based devices which have been reported to work with CoreELEC. Support for these devices is provided by the [**CoreELEC User Support Forums**](https://discourse.coreelec.org/).
+there is also an ever growing selection of [**Amlogic soc S905X(n)**](https://coreelec.org/dtb/) based devices which have been reported to work with CoreELEC. Support for these devices is provided by the [**CoreELEC User Support Forums**](https://discourse.coreelec.org/).
