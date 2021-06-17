@@ -14,8 +14,7 @@ Requirements:
 * [Class 10](https://www.sdcard.org/developers/sd-standard-overview/speed-class/) (USH 1/V 10) or better (μ)SD card or USB Flash Drive
 * Image Writing Software
 * Toothpick or paperclip (needed on some models to press the reset button)
-
-Use the [CoreELEC Download Helper](https://coreelec.org/#download) to download the desired CoreELEC Edition (Stable, Nightly or Legacy) to a personal computer, then install any of the following **image writing software** to **create a bootable (μ)SD card / USB Flash Drive** (boot media):
+* Image writing software:
 
 | Application | Function | Linux | Mac | Windows |
 |:----|:----:|:----:|:----:|:----:| 
@@ -26,7 +25,7 @@ Use the [CoreELEC Download Helper](https://coreelec.org/#download) to download t
 
 ## Creating boot media
 
-Create a (μ)SD card or USB Flash Drive by using the **image writing software**.
+Use the [CoreELEC Download Helper](https://coreelec.org/#download) to download the desired CoreELEC Edition (Stable, Nightly or Legacy) to a personal computer, then use the **image writing software** to **create a bootable (μ)SD card / USB Flash Drive** (boot media):
 
 ![image](https://user-images.githubusercontent.com/49594656/122330410-c0fdc580-cef8-11eb-9798-3689ca9487ea.png)
 
