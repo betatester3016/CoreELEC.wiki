@@ -19,9 +19,9 @@ Use the [CoreELEC Download Helper](https://coreelec.org/#download) to obtain the
 | [USBImager](https://gitlab.com/bztsrc/usbimager/-/tree/master) | X | X | X |
 | [Rufus](https://rufus.ie) | | | X |
 
-## New installation
+## Creating a bootable media
 
-Prepare a [Class 10](https://www.sdcard.org/developers/sd-standard-overview/speed-class/) (USH 1/V 10) or better (μ)SD card or a USB flash drive as follows:
+Prepare a [Class 10](https://www.sdcard.org/developers/sd-standard-overview/speed-class/) (USH 1/V 10) or better (μ)SD card, or a USB flash drive as follows:
 
 
 [ insert screenshots ]
@@ -48,13 +48,24 @@ Copy the [device tree](https://coreelec.org/dtb/) for the device to the main fol
 
 ## Booting the system
 
-To boot the system for the first time you have to use one from the following - sometimes only one way of doing this works!
+To boot the system for the first time use one from the following techniques:
 
-* Khadas VIM: insert SD card and boot into Upgrade Mode, LE will start automatically: Howto Boot Into Upgrade Mode - Khadas Docs
-* MINIX U1 / U9: insert SD card, plug in power cord. Then hold in power button for at least 6 seconds or until LE Logo appears.
-* Terminal Emulator: boot to Android, insert SD card/USB drive with LE, install Terminal Emulator app (either from Google Play or APKMirror), run it and type reboot update. Your box should reboot to LE.
-* toothpick method: disconnect the power supply, insert card/drive, push reset button and connect the power while holding the button. Wait until LibreELEC logo appears and release the button.
+NOTE: on some devices only one way of doing this works!
+
+* Khadas VIM: insert the media and boot into [Upgrade Mode](https://docs.khadas.com/vim3/HowtoBootIntoUpgradeMode.html), CoreELEC will start automatically.
+* MINIX U1 / U9: insert the media, plug in the power cord, then hold power button for a minimum of 6 seconds or until the CoreELEC logo appears.
+* Terminal Emulator: boot to Android, insert boot media, install [Jackpal's Terminal Emulator for Android](https://github.com/jackpal/Android-Terminal-Emulator). Open a terminal and type `reboot update`, followed by a tap on the [Enter] key. The box should reboot to CoreELEC.
+* Reset button: disconnect the power supply, insert boot media, push the reset button (sometimes only accessible with a toothpick via the AV port) and connect the power while holding the button. Wait until the CoreELEC logo appears, then release the button.
+
 * menu button method (works with very few devices): disconnect the power supply, insert card/drive, push menu button on your remote control and connect the power while holding the button. Wait until LibreELEC logo appears and release the button.
+
 * recovery method: boot into Android, insert card/thumb drive and choose Reboot to recovery. Your box should boot into LibreELEC.
 * recovery method (2nd variant): if you have "Update" app pre-installed open it, insert SD card with LE/connect USB drive, and choose any ZIP file in the app for update. Your box should reboot to LE.
 * recovery method (3rd variant): enable ADB (Google it) and issue adb reboot update command
+
+## What's next?
+
+[Setup Kodi](https://kodi.wiki/view/Settings) <p />
+Setup CoreELEC (under construction)
+
+
