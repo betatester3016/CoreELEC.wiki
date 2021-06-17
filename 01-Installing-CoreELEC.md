@@ -18,7 +18,7 @@ Use the [CoreELEC Download Helper](https://coreelec.org/#download) to obtain the
 | [UNetbootin](https://unetbootin.github.io/) | Bootable Media Creator | X | X | X |
 | [USBImager](https://gitlab.com/bztsrc/usbimager/-/tree/master) | Bootable Media Creator | X | X | X |
 | [Rufus](https://rufus.ie) | Bootable Media Creator | | | X |
-| [7-Zip](https://www.7-zip.org/download.html ) | Arhive Manager | X | X | X |
+| [7-Zip](https://www.7-zip.org/download.html ) | Archive Manager | X | X | X |
 
 ## Creating a boot media
 
