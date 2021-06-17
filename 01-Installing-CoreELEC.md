@@ -22,8 +22,6 @@ Use the [CoreELEC Download Helper](https://coreelec.org/#download) to obtain the
 
 ## Creating a boot media
 
-Extract the downloaded 
-
 Prepare a [Class 10](https://www.sdcard.org/developers/sd-standard-overview/speed-class/) (USH 1/V 10) or better (μ)SD card or USB Flash Drive by using the image writing software to create a bootable CoreELEC media on (μ)SD card / USB Flash Drive.
 
 ![image](https://user-images.githubusercontent.com/49594656/122330410-c0fdc580-cef8-11eb-9798-3689ca9487ea.png)
