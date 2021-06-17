@@ -6,7 +6,7 @@
 
 These instructions are for unsupported [**Amlogic soc S905X(n)**](https://coreelec.org/dtb/) based devices which have been reported to work with CoreELEC. End user support for these devices is provided by the [**CoreELEC User Support Forums**](https://discourse.coreelec.org/).
 
-Officially supported devices are covered in a different [section](https://github.com/betatester3016/CoreELEC/wiki/01-Installing-CoreELEC/_edit#supported-devices).
+Officially supported devices are covered in a different [section](https://github.com/betatester3016/CoreELEC/wiki/01-Installing-CoreELEC/#supported-devices).
 
 ## Preparation
 
