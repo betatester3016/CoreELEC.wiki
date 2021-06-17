@@ -4,7 +4,7 @@
 
 ## Device specific notes
 
-These instructions are for [**ARM based SBC's and TV boxes**](https://coreelec.org/dtb/) which have been reported to work with CoreELEC. <p /> End user support for these devices is provided by the [**CoreELEC User Support Forums**](https://discourse.coreelec.org/).
+The instructions bellow are for [**ARM based SBC's and TV Boxes**](https://coreelec.org/dtb/) reported to work with CoreELEC. End user support for these devices is provided by the [**CoreELEC User Support Forums**](https://discourse.coreelec.org/).
 
 ## Preparation
 
