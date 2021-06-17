@@ -202,8 +202,101 @@ Update CoreELEC to the next stable version.
 </details>
 
 <!---> ## CONNECTIONS #################################################### <--->
+
+<details>
+<summary> Connections </summary>
+
+<!---> begin <--->
+<ul>
+<li> 1 </li>
+</ul>
+<ul>
+<li> 2 </li>
+</ul>
+<ul>
+<li> 3 </li>
+</ul>
+</ul>
+<!---> end <--->
+
+</details>
 <!---> ## SERVICES ####################################################### <--->
+
+<details>
+<summary> Services </summary>
+
+<!---> begin <--->
+<ul>
+<li> 1 </li>
+</ul>
+<ul>
+<li> 2 </li>
+</ul>
+<ul>
+<li> 3 </li>
+</ul>
+</ul>
+<!---> end <--->
+
+</details>
+
 <!---> ## BLUETOOTH ###################################################### <--->
+
+<details>
+<summary> Bluetooth </summary>
+
+<!---> begin <--->
+<ul>
+<li> 1 </li>
+</ul>
+<ul>
+<li> 2 </li>
+</ul>
+<ul>
+<li> 3 </li>
+</ul>
+</ul>
+<!---> end <--->
+
+</details>
+
 <!---> ## HARDWARE ####################################################### <--->
+
+<details>
+<summary> Hardware </summary>
+
+<!---> begin <--->
+<ul>
+<li> 1 </li>
+</ul>
+<ul>
+<li> 2 </li>
+</ul>
+<ul>
+<li> 3 </li>
+</ul>
+</ul>
+<!---> end <--->
+
+</details>
+
 <!---> ## ABOUT ########################################################## <--->
+
+<details>
+<summary> About </summary>
+
+<!---> begin <--->
+<ul>
+<li> 1 </li>
+</ul>
+<ul>
+<li> 2 </li>
+</ul>
+<ul>
+<li> 3 </li>
+</ul>
+</ul>
+<!---> end <--->
+
+</details>
 
