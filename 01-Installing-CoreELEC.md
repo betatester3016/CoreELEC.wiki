@@ -46,8 +46,8 @@ To boot the system for the first time, one the following techniques can be used:
 
 NOTE: on certain devices only one method is possible, so please try them all before seeking support.
 
-* Use an Android apk: [Reboot to LibreELEC](https://play.google.com/store/apps/details?id=me.thomastv.rebootupdate) reportedly works with CoreELEC. Insert boot media and run the app.
-* Terminal Emulator: boot to Android, insert boot media, install [Jackpal's Terminal Emulator for Android](https://github.com/jackpal/Android-Terminal-Emulator). Open a terminal and type `reboot update`, followed by a tap on the [Enter] key. The box should reboot to CoreELEC.
+* Use an Android apk: [Reboot to LibreELEC](https://play.google.com/store/apps/details?id=me.thomastv.rebootupdate) reportedly works with CoreELEC. Insert boot media and run the app, then follow the onscreen instructions. The device should reboot into CoreELEC.
+* Terminal Emulator: boot to Android, insert boot media, install [Jackpal's Terminal Emulator for Android](https://github.com/jackpal/Android-Terminal-Emulator). Open a terminal and type `reboot update`, followed by the [Enter] key. The device should reboot into CoreELEC.
 * Reset button: also called the "toothpick method". Disconnect the power supply, insert boot media, push the reset button (sometimes only accessible with a toothpick or paperclip, can be hidden in the AV port), and connect the power while holding the button. Wait until the CoreELEC logo appears, then release the button.
 * Menu Button method: this method has been reported to work with some devices. Disconnect the power supply, insert boot media, then push menu button of the remote control, and connect the power while holding the button. Wait until the CoreELEC logo appears, then release the button.
 * Recovery method #01: boot into Android, insert boot media and choose `reboot to recovery`. The device should boot into CoreELEC.
