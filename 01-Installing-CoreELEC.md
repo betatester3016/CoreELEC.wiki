@@ -49,7 +49,7 @@ To boot CoreELEC for the first time, one the following techniques can be used:
 
 ## Notes
 
-* on certain devices only one method is possible, so please try each method before seeking support.
+* on certain devices only one method is possible. Please try each method before seeking support.
 * on some devices, only 1 USB slot allows for booting the device. Try each USB slot to find a working one.
 * some devices only boot from (μ)SD card while others prefer a USB Flash Drive.
 
@@ -57,8 +57,8 @@ To boot CoreELEC for the first time, one the following techniques can be used:
 
 Follow the instructions above but ignore the device tree section.
 
-* Khadas VIM: insert the media and boot into [Upgrade Mode](https://docs.khadas.com/vim3/HowtoBootIntoUpgradeMode.html), CoreELEC will start automatically.
-* MINIX U1 / U9: insert the media, plug in the power cord, then hold power button for a minimum of 6 seconds or until the CoreELEC logo appears.
+* Khadas VIM: insert boot media and start in [Upgrade Mode](https://docs.khadas.com/vim3/HowtoBootIntoUpgradeMode.html), CoreELEC will boot automatically.
+* MINIX: insert boot media, plug in the power cord, then hold power button for a minimum of 6 seconds or until the CoreELEC logo appears.
 
 ## Next steps
 
