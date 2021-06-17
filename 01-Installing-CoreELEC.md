@@ -69,4 +69,4 @@ To boot CoreELEC for the first time, one the following techniques can be used:
 ## Next steps
 
 [Setup Kodi](https://kodi.wiki/view/Settings) <p />
-Setup CoreELEC (under construction)
+[Setup CoreELEC](https://github.com/betatester3016/CoreELEC/wiki/Configuration-Addon) **(under construction)**
