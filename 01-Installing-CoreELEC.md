@@ -55,7 +55,7 @@ To boot CoreELEC for the first time, one the following techniques can be used:
 
 ## Supported Devices
 
-Follow the instructions above but ignore the device tree section.
+Follow the instructions above.
 
 * Khadas VIM: insert boot media and start in [Upgrade Mode](https://docs.khadas.com/vim3/HowtoBootIntoUpgradeMode.html), CoreELEC will boot automatically.
 * MINIX: insert boot media, plug in the power cord, then hold power button for a minimum of 6 seconds or until the CoreELEC logo appears.
