@@ -53,7 +53,7 @@ To boot CoreELEC for the first time, one the following techniques can be used:
 * **Recovery method #01**: boot into Android, insert boot media and choose `reboot to recovery`. The device should boot into CoreELEC.
 * **Recovery method #02**: if the device has an "Update" app pre-installed, open it, insert boot media, and choose any ZIP file in the app for update. The device should now boot into CoreELEC.
 * **Recovery method #03**: enable [ADB](https://support.honeywellaidc.com/s/article/How-to-use-adb-over-TCPIP-connect) and issue `adb reboot update`, followed by [Enter].
-* **Certain MINIX devices**: insert boot media, plug in the power cord, then hold power button for a minimum of 6 seconds or until the CoreELEC logo appears.
+* **Specific MINIX devices**: insert boot media, plug in the power cord, then hold power button for a minimum of 6 seconds or until the CoreELEC logo appears.
 
 **SBC**
 
