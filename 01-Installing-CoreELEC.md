@@ -10,7 +10,7 @@ Officially supported devices are covered in a different section.
 
 ## Preparation
 
-Use the [CoreELEC Download Helper](https://coreelec.org/#download) to obtain the desired CoreELEC Edition (Stable, Nightly or Legacy), and one of the following tools to create a bootable (μ)SD card / USB Flash Drive (boot media):
+Use the [CoreELEC Download Helper](https://coreelec.org/#download) to obtain the desired CoreELEC Edition (Stable, Nightly or Legacy), and use the following tools to create a bootable (μ)SD card / USB Flash Drive (boot media):
 
 | Application | Linux | Mac | Windows |
 |:----|:----:|:----:|:----:| 
@@ -18,33 +18,31 @@ Use the [CoreELEC Download Helper](https://coreelec.org/#download) to obtain the
 | [UNetbootin](https://unetbootin.github.io/) | X | X | X |
 | [USBImager](https://gitlab.com/bztsrc/usbimager/-/tree/master) | X | X | X |
 | [Rufus](https://rufus.ie) | | | X |
+| [7-Zip](https://www.7-zip.org/download.html ) | X | X | X |
 
 ## Creating a boot media
 
 Prepare a [Class 10](https://www.sdcard.org/developers/sd-standard-overview/speed-class/) (USH 1/V 10) or better (μ)SD card or USB Flash Drive as follows:
 
-
 [ insert screenshots ]
 
-NOTE: On some devices, only 1 USB slot allows for booting the device. Try each USB slot to find a working one.<p />
-NOTE: Some devices are unable to boot from a USB drive.
-
-Use the downloaded image writing software to burn the downloaded coreelec image file to the (μ)SD card / USB Flash Drive.
+Use the downloaded image writing software to burn the downloaded CoreELEC image to the (μ)SD card / USB Flash Drive.
 
 Once completed, the (μ)SD card / USB Flash Drive capacity should show as 512MB. The remainder of the drive will be initialized during first boot as storage partition for CoreELEC user data.
 
-## Device trees
+NOTE: On some devices, only 1 USB slot allows for booting the device. Try each USB slot to find a working one.<p />
+      Some devices are unable to boot from a USB drive.
 
-Browse to the Device Trees folder on the boot media, and copy the .dtb image file for the device CoreELEC will be running on, to the the main (root) folder of the (μ)SD card / USB Flash Drive, then rename it to dtb.img
+## Device tree
 
-      example: for a box with 2GB of RAM and 100Mbit Ethernet, you should download gxbb_p200_2G_100M.dtb
-      example: for boxes with Gigabit Ethernet download gxbb_p200_1Gbit.dtb
+Browse to the Device Trees folder from the boot media, and copy the .dtb image file for the device CoreELEC will be running on to the the main (root) folder of the (μ)SD card / USB Flash Drive, then rename it to dtb.img
 
-## Booting the system
+      example: for a device with 2GB of RAM and 100Mbit Ethernet, select gxbb_p200_2G_100M.dtb
+      example: for a device with Gigabit Ethernet select gxbb_p200_1Gbit.dtb
 
-To boot the system for the first time, one the following techniques can be used:
+## Booting CoreELEC
 
-NOTE: on certain devices only one method is possible, so please try them all before seeking support.
+To boot CoreELEC for the first time, one the following techniques can be used:
 
 * Use an Android apk: [Reboot to LibreELEC](https://play.google.com/store/apps/details?id=me.thomastv.rebootupdate) reportedly works with CoreELEC. Insert boot media and run the app, then follow the onscreen instructions. The device should reboot into CoreELEC.
 * Terminal Emulator: boot to Android, insert boot media, install [Jackpal's Terminal Emulator for Android](https://github.com/jackpal/Android-Terminal-Emulator). Open a terminal and type `reboot update`, followed by the [Enter] key. The device should reboot into CoreELEC.
@@ -52,7 +50,9 @@ NOTE: on certain devices only one method is possible, so please try them all bef
 * Menu Button method: this method has been reported to work with some devices. Disconnect the power supply, insert boot media, then push menu button of the remote control, and connect the power while holding the button. Wait until the CoreELEC logo appears, then release the button.
 * Recovery method #01: boot into Android, insert boot media and choose `reboot to recovery`. The device should boot into CoreELEC.
 * Recovery method #02: if the device has an "Update" app pre-installed, open it, insert boot media, and choose any ZIP file in the app for update. The device should now boot into CoreELEC.
-* Recovery method #03: enable [ADB](https://support.honeywellaidc.com/s/article/How-to-use-adb-over-TCPIP-connect) and issue `adb reboot update` [enter]
+* Recovery method #03: enable [ADB](https://support.honeywellaidc.com/s/article/How-to-use-adb-over-TCPIP-connect) and issue `adb reboot update`, followed by [Enter].
+
+NOTE: on certain devices only one method is possible, so please try each method before seeking support.
 
 ## Supported Devices
 
@@ -63,5 +63,3 @@ NOTE: on certain devices only one method is possible, so please try them all bef
 
 [Setup Kodi](https://kodi.wiki/view/Settings) <p />
 Setup CoreELEC (under construction)
-
-
