@@ -44,7 +44,7 @@ If required, copy the corresponding [remote configuraton file](https://github.co
 
 To boot CoreELEC for the first time, one the following techniques can be used:
 
-**TV boxes**
+**TV box**
 
 * **Android APK method**: [Reboot to LibreELEC](https://play.google.com/store/apps/details?id=me.thomastv.rebootupdate) reportedly works with CoreELEC. Insert boot media and run the app, then follow the onscreen instructions. The device should reboot into CoreELEC.
 * **Terminal Emulator method**: boot to Android, insert boot media, install [Jackpal's Terminal Emulator for Android](https://github.com/jackpal/Android-Terminal-Emulator). Open a terminal and type `reboot update`, followed by the [Enter] key. The device should reboot into CoreELEC.
