@@ -1,8 +1,8 @@
 ## Basic troubleshooting steps
 
-Before reaching out to our support forum, first try to reproduce the error with a fresh installation on external meda.
+Before reaching out to our support forum, first try to reproduce the error with a fresh installation on external media.
 
-If the issue is not solved by a clean instal, follow this guide to retrieve a debug log of the system:
+If the issue is not solved by a clean install, follow this guide to retrieve a debug log of the system:
 
 * enable debug logging in Kodi settings
 
@@ -20,10 +20,10 @@ A link to http://ix.io will be generated, containing the debug information of th
 
 ## Other debug information
 
-Sometimes other debug information are needed like dmesg.
+Sometimes other debug information is needed like for example dmesg output.
 
-Open a SSH connection to your device and enter:
+Create an SSH connection to the device and enter:
 
       dmesg | paste
 
-A link will be created which can be useed when requesting support.
+A link will be created which can be used when requesting support.
