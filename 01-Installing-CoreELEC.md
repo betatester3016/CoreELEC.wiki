@@ -35,7 +35,7 @@ Once completed, the (μ)SD card / USB Flash Drive capacity should show 512MB. **
 
 ## Device tree
 
-Browse to the [**device_trees**](https://coreelec.org/dtb/) folder on the boot media, and copy the **.dtb image file** for the device CoreELEC will be running onto the main (root) folder of the (μ)SD card / USB Flash Drive, then **rename it** to **dtb.img**
+Browse to the [**device_trees**](https://coreelec.org/dtb/) folder on the boot media, and copy the **.dtb image file** for the device that will be running CoreELEC onto the main (root) folder of the (μ)SD card / USB Flash Drive, then **rename it** to **dtb.img**
 
 ![image](https://user-images.githubusercontent.com/49594656/122331599-b7755d00-cefa-11eb-8225-6b0e532ae04f.png)
 
