@@ -102,7 +102,7 @@ Usage: ceemmc [options]
  -h, --help     print this help
 `````
 
-## Option 01: No CoreELEC installation on eMMC
+## Scenario 1: No CoreELEC installation on eMMC
 
 `````
    Install in dual boot mode, CoreELEC and Android on eMMC
@@ -138,7 +138,7 @@ Usage: ceemmc [options]
 
 `````
 
-## Option 02: existing CoreELEC dual boot installation
+## Scenario 2: existing CoreELEC dual boot installation
 
 `````
    Migrate CoreELEC dual boot to single boot installation
@@ -178,7 +178,7 @@ Usage: ceemmc [options]
            CoreELEC dual boot installation on eMMC will be removed.
 `````
 
-## Option 03: Existing CoreELEC single boot installation on eMMC
+## Scenario 3: Existing CoreELEC single boot installation on eMMC
 
 `````
    Renew current CoreELEC single boot installation on eMMC
@@ -199,7 +199,7 @@ Usage: ceemmc [options]
            partition on eMMC to the current used SD or USB device
 `````
 
-Option 04: Existing CoreELEC installation on eMMC
+Scenario 4: Existing CoreELEC installation on eMMC
 
 `````
        [1] Make a copy of current CoreELEC installation on eMMC to current used SD or USB device
