@@ -199,7 +199,7 @@ Usage: ceemmc [options]
            partition on eMMC to the current used SD or USB device
 `````
 
-Scenario 4: Existing CoreELEC installation on eMMC
+## Scenario 4: Existing CoreELEC installation on eMMC
 
 `````
        [1] Make a copy of current CoreELEC installation on eMMC to current used SD or USB device
