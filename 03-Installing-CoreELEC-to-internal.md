@@ -1,5 +1,7 @@
 ## Team CoreELEC ceemmc tool
 
+![image](https://user-images.githubusercontent.com/49594656/122976875-7944c700-d35a-11eb-96bb-fe25bd974ddb.png)
+
 **This tool is written by Team CoreELEC and exclusive for Amlogic devices running CoreELEC!**
 
 The ceemmc tool can be used for a safe installation of CoreELEC to internal eMMC storage. Users have the choice to install CoreELEC on their eMMC in dual or single boot mode.
@@ -85,21 +87,10 @@ Booted from current CoreELEC installation on eMMC
 
 ## How to use the ceemmc tool:
 
-`````
-CoreELEC:~ # ceemmc -h
-
-Starting CoreELEC eMMC installation tool...
-Usage: ceemmc [options]
-
- This tool is written by Team CoreELEC, vpeter, Portisch
-
-[options]
- -v             verbose output
- -h, --help     print this help
-
 The tool do have a short and long help description. Use -h for the short and --help for the long description:
 
-CoreELEC:~ # ceemmc --help
+`````
+CoreELEC:~ # ceemmc -h
 
 Starting CoreELEC eMMC installation tool...
 Usage: ceemmc [options]
