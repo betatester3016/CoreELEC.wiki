@@ -41,7 +41,7 @@ Browse to the [**device_trees**](https://coreelec.org/dtb/) folder on the boot m
 
 **Instructions**
 
-Please use the tables bellow to identify a device tree for your device:
+Please use the tables bellow to identify a device tree for the target device:
 
 Table 1 - Differences between a **generic** and a **device specific** device tree
 
