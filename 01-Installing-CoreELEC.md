@@ -52,7 +52,7 @@ Table 1
 
 Table 2
 
-| ID | CPU |
+| ID | SoC |
 |:-----|:-----|
 | AXG | A113X, A113D |
 | G12A | S905X2, S905D2 |
