@@ -52,7 +52,7 @@ Table 1
 
 Table 2
 
-| TYPE | SoC |
+| FAMILY | SoC |
 |:-----|:-----|
 | AXG | A113X, A113D |
 | G12A | S905X2, S905D2 |
@@ -63,13 +63,11 @@ Table 2
 | SM1 | S905X3, S905D3 |
 | TXLX | 962X, 962E |
 
+## Remote Control Unit
 
+CoreELEC natively supports a vast selection of infrared remote control units (remote).
 
-## Remote Controller Unit
-
-CoreELEC natively supports a vast selection of infrared remote controllers.
-
-If CoreELEC does not respond to the remote that came factory shipped with the device and the batteries are good, a [remote configuraton file](https://github.com/CoreELEC/remotes/tree/main/AmRemote) can be copied onto the main (root) folder of the boot media to make the remote work. 
+If CoreELEC does not respond to an otherwise functional factory remote, a [remote configuraton file](https://github.com/CoreELEC/remotes/tree/main/AmRemote) can be copied onto the main (root) folder of the boot media to make the remote work. 
 
 ## Booting CoreELEC
 
