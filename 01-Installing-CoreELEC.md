@@ -39,7 +39,7 @@ Browse to the [**device_trees**](https://coreelec.org/dtb/) folder on the boot m
 
 ![image](https://user-images.githubusercontent.com/49594656/122331599-b7755d00-cefa-11eb-8225-6b0e532ae04f.png)
 
-**Legend**
+**Instructions**
 
 Please use the tables bellow to identify a device tree for your device:
 
