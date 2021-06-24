@@ -43,21 +43,24 @@ Browse to the [**device_trees**](https://coreelec.org/dtb/) folder on the boot m
 
 Please use the tables bellow to identify a device tree for your device:
 
-Table 1
+Table 1 - Differences between a **generic** and a **device specific** device tree
 
 | Device          | SoC    | RAM | Device Tree         | Type |
 |:-----|:-----|:-----|:-----|:-----|
 | ~~TICTID TX6 Plus~~ | **S905X3** | **4G**  | sm1_s905x3_4g_**1gbit** | Generic |
 | **Odroid C4** | ~~S905X3~~ | ~~4G~~ | **sm1_s905x3_odroid_c4** | Device specific |
 
-Table 2 (updated as devices are added or ~~retired~~)
+Table 2 - Board reference & SoC status within CoreELEC development cycle
+
+| -ng / Matrix | _Legacy_ | ~~Retired~~ |
+|:-----:|:-----:|:-----:|
 
 | FAMILY | SoC |
 |:-----|:-----|
 | AXG | A113X, A113D |
 | G12A | S905X2, S905D2 |
 | G12B | S922X, A311D |
-| GXBB | S905, S905H, S905M |
+| GXBB | _S905_, S905H, S905M |
 | GXL | S905D, S905X, S905W, S905L, S905M2, S805X, S805Y |
 | GXM | S912 |
 | SM1 | S905X3, S905D3 |
