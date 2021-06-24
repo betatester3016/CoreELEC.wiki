@@ -67,7 +67,7 @@ Table 2
 
 CoreELEC natively supports a vast selection of infrared remote control units (remote).
 
-If CoreELEC does not respond to an otherwise functional factory remote, a [remote configuraton file](https://github.com/CoreELEC/remotes/tree/main/AmRemote) can be copied onto the main (root) folder of the boot media to make the remote work. 
+If CoreELEC does not respond to an otherwise functional factory remote, a compatible [remote configuraton file](https://github.com/CoreELEC/remotes/tree/main/AmRemote) can be copied onto the main (root) folder of the boot media to make the remote work. 
 
 ## Booting CoreELEC
 
