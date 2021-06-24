@@ -13,7 +13,7 @@ The instructions bellow are for [**ARM based SBC's and TV Boxes**](https://coree
 Requirements:
 
 * Personal Computer with Internet Access
-* [Class 10](https://www.sdcard.org/developers/sd-standard-overview/speed-class/) (USH 1/V 10) or better (μ)SD card or USB Flash Drive meeting device specifications ([1](https://github.com/betatester3016/CoreELEC/wiki/01-Installing-CoreELEC/_edit#references))
+* [Class 10](https://www.sdcard.org/developers/sd-standard-overview/speed-class/) (USH 1/V 10) or better (μ)SD card or USB Flash Drive meeting device specifications ([1](https://github.com/betatester3016/CoreELEC/wiki/01-Installing-CoreELEC/#references))
 * Image Writing Software
 * Toothpick or paperclip (needed on some models to press the reset button)
 * Image writing software:
