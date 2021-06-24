@@ -52,7 +52,7 @@ Table 1 - Differences between a **generic** and a **device specific** device tre
 
 Table 2 - Board reference & SoC status within CoreELEC development cycle
 
-| -ng / Matrix | _Legacy_ | ~~Retired~~ |
+| Latest (Matrix) | _Legacy_ (9.2.7) | ~~Retired~~ (sorry) |
 |:-----:|:-----:|:-----:|
 
 | FAMILY | SoC |
