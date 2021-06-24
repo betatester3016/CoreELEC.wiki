@@ -41,6 +41,8 @@ Browse to the [**device_trees**](https://coreelec.org/dtb/) folder on the boot m
 
 **Legend**
 
+Please use the tables bellow to identify a device tree for your device:
+
 Table 1
 
 | Device          | SoC    | RAM | Device Tree         | Type |
