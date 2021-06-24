@@ -41,6 +41,15 @@ Browse to the [**device_trees**](https://coreelec.org/dtb/) folder on the boot m
 
 **Legend**
 
+Table 1
+
+| Device          | SoC    | RAM | Device Tree         | Type |
+|:-----|:-----|:-----|:-----|:-----|
+| ~~TICTID TX6 Plus~~ | **S905X3** | **4G**  | sm1_s905x3_4g_**1gbit** | Generic |
+| **Odroid C4** | ~~S905X3~~ | ~~4G~~ | **sm1_s905x3_odroid_c4** | Device specific |
+
+Table 2
+
 | ID | CPU |
 |:-----|:-----|
 | AXG | A113X, A113D |
@@ -51,6 +60,8 @@ Browse to the [**device_trees**](https://coreelec.org/dtb/) folder on the boot m
 | GXM | S912 |
 | SM1 | S905X3, S905D3 |
 | TXLX | 962X, 962E |
+
+
 
 ## Remote Controller Unit
 
