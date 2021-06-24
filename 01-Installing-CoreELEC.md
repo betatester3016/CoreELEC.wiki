@@ -66,12 +66,6 @@ Table 2 - Board reference & SoC status within CoreELEC development cycle
 | SM1 | S905X3, S905D3 |
 | TXLX | 962X, 962E |
 
-## Remote Control Unit
-
-CoreELEC natively supports a vast selection of infrared remote control units (remote).
-
-If CoreELEC does not respond to an otherwise functional factory remote, a compatible [remote configuraton file](https://github.com/CoreELEC/remotes/tree/main/AmRemote) can be copied onto the main (root) folder of the boot media to make the remote work. 
-
 ## Booting CoreELEC
 
 To boot CoreELEC for the first time, one the following techniques can be used:
@@ -91,6 +85,13 @@ To boot CoreELEC for the first time, one the following techniques can be used:
 
 * **Khadas VIM**: insert boot media and start in [Upgrade Mode](https://docs.khadas.com/vim3/HowtoBootIntoUpgradeMode.html). The device should now boot into CoreELEC.
 * **Odroid**: insert boot media, unplug eMMC, then power on. The device should now boot into CoreELEC.
+
+## Remote Control Unit
+
+CoreELEC natively supports a vast selection of infrared remote control units (remote).
+
+If CoreELEC does not respond as expected to an otherwise functional factory remote, a compatible [remote configuraton file](https://github.com/CoreELEC/remotes/tree/main/AmRemote) can be copied onto the main (root) folder of the boot media to make the remote work. 
+
 
 
 ## Notes
