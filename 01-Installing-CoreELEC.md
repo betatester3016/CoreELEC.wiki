@@ -13,7 +13,7 @@ The instructions bellow are for [**ARM based SBC's and TV Boxes**](https://coree
 Requirements:
 
 * Personal Computer with Internet Access
-* [Class 10](https://www.sdcard.org/developers/sd-standard-overview/speed-class/) (USH 1/V 10) or better (μ)SD card or USB Flash Drive
+* [Class 10](https://www.sdcard.org/developers/sd-standard-overview/speed-class/) (USH 1/V 10) or better (μ)SD card or USB Flash Drive meeting device specifications ([1](https://github.com/betatester3016/CoreELEC/wiki/01-Installing-CoreELEC/_edit#references))
 * Image Writing Software
 * Toothpick or paperclip (needed on some models to press the reset button)
 * Image writing software:
@@ -77,11 +77,15 @@ To boot CoreELEC for the first time, one the following techniques can be used:
 
 ## Notes
 
-* on certain devices only one method is possible. Please try each method before seeking support.
+* on certain devices only one method is possible. The methods are listed from easy to complex. Please try each method before seeking support.
 * on some devices, only 1 USB slot allows for booting the device. Please try each USB slot before seeking support.
-* some devices only boot from (μ)SD card while others prefer a USB Flash Drive.
+* some devices only boot from (μ)SD card while others only accept a USB Flash Drive.
 
 ## Next steps
 
 [Setup Kodi](https://kodi.wiki/view/Settings) <p />
 [Setup CoreELEC](https://github.com/betatester3016/CoreELEC/wiki/Configuration-Addon) **(under construction)**
+
+## References
+
+(1) ensure boot media is compatible with device (eq: a 16Gb SD Card slot might be unable to boot a 32Gb SD Card). 8Gb should be recognized by the vast majority of Android TV Boxes.
