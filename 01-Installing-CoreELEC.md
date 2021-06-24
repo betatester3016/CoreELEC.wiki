@@ -47,7 +47,7 @@ Browse to the [**device_trees**](https://coreelec.org/dtb/) folder on the boot m
 | G12A | S905X2, S905D2 |
 | G12B | S922X, A311D |
 | GXBB | S905, S905H, S905M |
-| GXL | S905D, S905X, S905W, S905L, <br />S905M2, S805X, S805Y |
+| GXL | S905D, S905X, S905W, S905L, S905M2, S805X, S805Y |
 | GXM | S912 |
 | SM1 | S905X3, S905D3 |
 | TXLX | 962X, 962E |
