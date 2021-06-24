@@ -50,7 +50,7 @@ Table 1
 | ~~TICTID TX6 Plus~~ | **S905X3** | **4G**  | sm1_s905x3_4g_**1gbit** | Generic |
 | **Odroid C4** | ~~S905X3~~ | ~~4G~~ | **sm1_s905x3_odroid_c4** | Device specific |
 
-Table 2
+Table 2 (updated as devices are added or ~~retired~~)
 
 | FAMILY | SoC |
 |:-----|:-----|
