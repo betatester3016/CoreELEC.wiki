@@ -2,7 +2,7 @@
 
 ![toothpick](https://user-images.githubusercontent.com/49594656/122660724-04e70980-d149-11eb-8330-dd746c59554c.png)
 
-#### Team CoreELEC strongly recommends running from (μ)SD card / USB Flash Drive!
+#### Team CoreELEC strongly recommends running from (μ)SD Card / USB Flash Drive!
 
 ## Device specific notes
 
@@ -13,7 +13,7 @@ The instructions bellow are for [**ARM based SBC's and TV Boxes**](https://coree
 Requirements:
 
 * Personal Computer with Internet Access
-* [Class 10](https://www.sdcard.org/developers/sd-standard-overview/speed-class/) (USH 1/V 10) or better (μ)SD card or USB Flash Drive meeting device specifications ([1](https://github.com/betatester3016/CoreELEC/wiki/01-Installing-CoreELEC/#references))
+* [Class 10](https://www.sdcard.org/developers/sd-standard-overview/speed-class/) (USH 1/V 10) or better (μ)SD Card or USB Flash Drive meeting device specifications ([1](https://github.com/betatester3016/CoreELEC/wiki/01-Installing-CoreELEC/#references))
 * Image Writing Software
 * Toothpick or paperclip (needed on some models to press the reset button)
 * Image writing software:
@@ -27,15 +27,15 @@ Requirements:
 
 ## Creating boot media
 
-Use the [CoreELEC Download Helper](https://coreelec.org/#download) to download the desired CoreELEC Edition (Stable, Nightly or Legacy) onto a personal computer, then use the **image writing software** to **create a bootable (μ)SD card / USB Flash Drive** (boot media):
+Use the [CoreELEC Download Helper](https://coreelec.org/#download) to download the desired CoreELEC Edition (Stable, Nightly or Legacy) onto a personal computer, then use the **image writing software** to **create a bootable (μ)SD Card / USB Flash Drive** (boot media):
 
 ![image](https://user-images.githubusercontent.com/49594656/122330410-c0fdc580-cef8-11eb-9798-3689ca9487ea.png)
 
-Once completed, the (μ)SD card / USB Flash Drive capacity should show 512MB. **The remainder of the drive** will be initialized during first boot as storage partition for CoreELEC user data.
+Once completed, the (μ)SD Card / USB Flash Drive capacity should show 512MB. **The remainder of the drive** will be initialized during first boot as storage partition for CoreELEC user data.
 
 ## Device tree
 
-Browse to the [**device_trees**](https://coreelec.org/dtb/) folder on the boot media, and copy the **.dtb image file** for the device that will be running CoreELEC onto the main (root) folder of the (μ)SD card / USB Flash Drive, then **rename it** to **dtb.img**
+Browse to the [**device_trees**](https://coreelec.org/dtb/) folder on the boot media, and copy the **.dtb image file** for the device that will be running CoreELEC onto the main (root) folder of the (μ)SD Card / USB Flash Drive, then **rename it** to **dtb.img**
 
 ![image](https://user-images.githubusercontent.com/49594656/122331599-b7755d00-cefa-11eb-8225-6b0e532ae04f.png)
 
@@ -79,7 +79,7 @@ To boot CoreELEC for the first time, one the following techniques can be used:
 
 * on certain devices only one method is possible. The methods are listed from easy to complex. Please try each method before seeking support.
 * on some devices, only 1 USB slot allows for booting the device. Please try each USB slot before seeking support.
-* some devices only boot from (μ)SD card while others only accept a USB Flash Drive.
+* some devices only boot from (μ)SD Card while others only accept a USB Flash Drive.
 
 ## Next steps
 
@@ -88,4 +88,4 @@ To boot CoreELEC for the first time, one the following techniques can be used:
 
 ## References
 
-([1](https://github.com/betatester3016/CoreELEC/wiki/01-Installing-CoreELEC#preparation)) ensure boot media is compatible with device (eq: a 16Gb SD Card slot might be unable to boot a 32Gb SD Card). 8Gb should be recognized by the vast majority of Android TV Boxes.
+([1](https://github.com/betatester3016/CoreELEC/wiki/01-Installing-CoreELEC#preparation)) ensure boot media is compatible with device (eq: a 16Gb (μ)SD Card slot might be unable to boot a 32Gb (μ)SD Card). 8Gb should be recognized by the vast majority of Android TV Boxes.
