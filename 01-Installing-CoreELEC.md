@@ -92,7 +92,20 @@ CoreELEC natively supports a vast selection of infrared remote control units (re
 
 If CoreELEC does not respond as expected to an otherwise functional factory remote, a compatible [remote configuraton file](https://github.com/CoreELEC/remotes/tree/main/AmRemote) can be copied onto the main (root) folder of the boot media to make the remote work. 
 
+## Vacuum Fluorescent Display (VFD)
 
+![image](https://user-images.githubusercontent.com/49594656/123199478-8ce45080-d474-11eb-98d6-ae093b5727f1.png)
+
+For devices with a VFD:
+
+* Proceed to [Arthur’s VFD Repository](https://github.com/arthur-liberman/vfd-configurations)
+* Download the configuration that matches the device and rename it to vfd.conf
+* Make sure the file is saved in RAW format
+* Copy the vfd.conf file to the /storage/.config folder of the device
+* Install the OpenVFD Service add on from the CoreELEC Repository
+* Reboot the device
+
+_Currently only 1 device is know to require a custom dtb.img: the A95X-R2. The dtb.img for this device can be found in the device_trees folder of the boot media._
 
 ## Notes
 
