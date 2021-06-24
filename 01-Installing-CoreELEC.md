@@ -26,7 +26,9 @@ The instructions bellow are for [**ARM based SBC's and TV Boxes**](https://coree
 | [USBImager](https://gitlab.com/bztsrc/usbimager/-/tree/master) | Bootable Media Creator | X | X | X |
 | [Rufus](https://rufus.ie) | Bootable Media Creator | | | X |
 
-Linux command line: `dd if=<image name> of=</dev/path/of/card> bs=1M conv=fsync`
+Linux command line: 
+
+`tar xzOf image.tar.gz | dd of=</dev/path/to/bootmedia> bs=1M conv=fsync`
 
 ## Creating boot media
 
