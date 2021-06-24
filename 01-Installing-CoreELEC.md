@@ -39,6 +39,19 @@ Browse to the [**device_trees**](https://coreelec.org/dtb/) folder on the boot m
 
 ![image](https://user-images.githubusercontent.com/49594656/122331599-b7755d00-cefa-11eb-8225-6b0e532ae04f.png)
 
+**Legend**
+
+| ID | CPU |
+|:-----|:-----|
+| AXG | A113X, A113D |
+| G12A | S905X2, S905D2 |
+| G12B | S922X, A311D |
+| GXBB | S905, S905H, S905M |
+| GXL | S905D, S905X, S905W, S905L, <br />S905M2, S805X, S805Y |
+| GXM | S912 |
+| SM1 | S905X3, S905D3 |
+| TXLX | 962X, 962E |
+
 If required, copy the corresponding [remote configuraton file](https://github.com/CoreELEC/remotes) onto the main (root) folder of the boot media.
 
 ## Booting CoreELEC
