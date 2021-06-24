@@ -26,7 +26,7 @@ The instructions bellow are for [**ARM based SBC's and TV Boxes**](https://coree
 | [USBImager](https://gitlab.com/bztsrc/usbimager/-/tree/master) | Bootable Media Creator | X | X | X |
 | [Rufus](https://rufus.ie) | Bootable Media Creator | | | X |
 
-Linux command line: 
+**Linux command line**: 
 
      gunzip ce_image.img.gz | dd of=</dev/path/to/bootmedia> bs=1M conv=fsync
 
