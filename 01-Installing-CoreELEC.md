@@ -45,10 +45,10 @@ Please use the tables bellow to identify a device tree for the target device:
 
 Table 1 - Differences between a **generic** and a **device specific** device tree
 
-| Device          | SoC    | RAM | Device Tree         | Type |
-|:-----|:-----|:-----|:-----|:-----|
-| ~~TICTID TX6 Plus~~ | **S905X3** | **4G**  | sm1_s905x3_4g_**1gbit** | Generic |
-| **Odroid C4** | ~~S905X3~~ | ~~4G~~ | **sm1_s905x3_odroid_c4** | Device specific |
+| Type |  | Device | SoC | RAM | Device Tree |
+|:-----|:-----|:-----|:-----|:-----|:-----|
+| Generic dtb |  |~~TICTID TX6 Plus~~ | **`S905X3`** | **`4G`**  | sm1_s905x3_4g_**`1gbit`** | 
+| Device specific dtb|  | **`Odroid C4`** | ~~S905X3~~ | ~~4G~~ | **sm1_s905x3_`odroid_c4`** |
 
 Table 2 - Board reference & SoC status within CoreELEC development cycle
 
