@@ -56,7 +56,7 @@ Browse to the [**device_trees**](https://coreelec.org/dtb/) folder on the boot m
 
 CoreELEC natively supports a vast selection of infrared remote controllers.
 
-If CoreELEC does not respond to the remote that came factory shipped with the device and the batteries are good, a [remote configuraton file](https://github.com/CoreELEC/remotes) can be copied onto the main (root) folder of the boot media to make the remote work. 
+If CoreELEC does not respond to the remote that came factory shipped with the device and the batteries are good, a [remote configuraton file](https://github.com/CoreELEC/remotes/tree/main/AmRemote) can be copied onto the main (root) folder of the boot media to make the remote work. 
 
 ## Booting CoreELEC
 
