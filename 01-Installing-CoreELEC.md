@@ -52,7 +52,9 @@ Browse to the [**device_trees**](https://coreelec.org/dtb/) folder on the boot m
 | SM1 | S905X3, S905D3 |
 | TXLX | 962X, 962E |
 
-If required, copy the corresponding [remote configuraton file](https://github.com/CoreELEC/remotes) onto the main (root) folder of the boot media.
+## Remote Controller Unit
+
+If the remote controller does not work out of the box, a [remote configuraton file](https://github.com/CoreELEC/remotes) can be copied onto the main (root) folder of the boot media.
 
 ## Booting CoreELEC
 
