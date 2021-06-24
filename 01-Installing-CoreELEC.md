@@ -86,6 +86,12 @@ To boot CoreELEC for the first time, one the following techniques can be used:
 * **Khadas VIM**: insert boot media and start in [Upgrade Mode](https://docs.khadas.com/vim3/HowtoBootIntoUpgradeMode.html). The device should now boot into CoreELEC.
 * **Odroid**: insert boot media, unplug eMMC, then power on. The device should now boot into CoreELEC.
 
+**Notes**
+
+* on certain devices only one method is possible. The methods are listed from easy to complex. Please try each method before seeking support.
+* on some devices, only 1 USB slot allows for booting the device. Please try each USB slot before seeking support.
+* some devices only boot from (μ)SD Card while others only accept a USB Flash Drive.
+
 ## Remote Control Unit
 
 CoreELEC natively supports a vast selection of infrared remote control units (remote).
@@ -96,22 +102,16 @@ If CoreELEC does not respond as expected to an otherwise functional factory remo
 
 ![image](https://user-images.githubusercontent.com/49594656/123199478-8ce45080-d474-11eb-98d6-ae093b5727f1.png)
 
-For devices with a VFD:
+For devices with a VFD similar to the one in the picture above:
 
 * Proceed to [Arthur’s VFD Repository](https://github.com/arthur-liberman/vfd-configurations)
-* Download the configuration that matches the device and rename it to vfd.conf
-* Make sure the file is saved in RAW format
+* Find a configuration that matches the device and rename it to vfd.conf
+* Ensure the file is saved in **RAW** format
 * Copy the vfd.conf file to the /storage/.config folder of the device
-* Install the OpenVFD Service add on from the CoreELEC Repository
+* Install the OpenVFD Service via the Kodi addon manager from the CoreELEC Repository
 * Reboot the device
 
 _Currently only 1 device is know to require a custom dtb.img: the A95X-R2. The dtb.img for this device can be found in the device_trees folder of the boot media._
-
-## Notes
-
-* on certain devices only one method is possible. The methods are listed from easy to complex. Please try each method before seeking support.
-* on some devices, only 1 USB slot allows for booting the device. Please try each USB slot before seeking support.
-* some devices only boot from (μ)SD Card while others only accept a USB Flash Drive.
 
 ## Next steps
 
