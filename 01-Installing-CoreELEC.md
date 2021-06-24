@@ -26,6 +26,8 @@ The instructions bellow are for [**ARM based SBC's and TV Boxes**](https://coree
 | [USBImager](https://gitlab.com/bztsrc/usbimager/-/tree/master) | Bootable Media Creator | X | X | X |
 | [Rufus](https://rufus.ie) | Bootable Media Creator | | | X |
 
+Linux command line: `dd if=<image name> of=</dev/path/of/card> bs=1M conv=fsync`
+
 ## Creating boot media
 
 Use the [CoreELEC Download Helper](https://coreelec.org/#download) to download the desired CoreELEC Edition (Stable, Nightly or Legacy) onto a personal computer, then use the **image writing software** to **create a bootable (μ)SD Card / USB Flash Drive** (boot media):
@@ -37,6 +39,8 @@ Once completed, the (μ)SD Card / USB Flash Drive capacity should show 512MB. **
 ## Device tree
 
 Browse to the [**device_trees**](https://coreelec.org/dtb/) folder on the boot media, and copy the **.dtb image file** for the device that will be running CoreELEC onto the main (root) folder of the (μ)SD Card / USB Flash Drive, then **rename it** to **dtb.img**
+
+**NOTE**: this step might require removing and reinserting the boot media to have the partition recognized by the OS.
 
 ![image](https://user-images.githubusercontent.com/49594656/122331599-b7755d00-cefa-11eb-8225-6b0e532ae04f.png)
 
