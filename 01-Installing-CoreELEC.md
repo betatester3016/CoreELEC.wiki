@@ -28,7 +28,7 @@ The instructions bellow are for [**ARM based SBC's and TV Boxes**](https://coree
 
 Linux command line: 
 
-`tar xzOf image.tar.gz | dd of=</dev/path/to/bootmedia> bs=1M conv=fsync`
+`gunzip ce_image.img.gz | dd of=</dev/path/to/bootmedia> bs=1M conv=fsync`
 
 ## Creating boot media
 
