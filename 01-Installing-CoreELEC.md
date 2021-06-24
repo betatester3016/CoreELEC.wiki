@@ -28,7 +28,7 @@ The instructions bellow are for [**ARM based SBC's and TV Boxes**](https://coree
 
 Linux command line: 
 
-`gunzip ce_image.img.gz | dd of=</dev/path/to/bootmedia> bs=1M conv=fsync`
+     gunzip ce_image.img.gz | dd of=</dev/path/to/bootmedia> bs=1M conv=fsync
 
 ## Creating boot media
 
@@ -66,14 +66,14 @@ Table 2 - Board reference & SoC status within CoreELEC development cycle
 
 | BOARD | SoC |
 |:-----|:-----|
-| AXG | A113X, A113D |
+| ~~AXG~~ | ~~A113X~~, ~~A113D~~ |
 | G12A | S905X2, S905D2 |
 | G12B | S922X, A311D |
 | GXBB | _S905_, S905H, S905M |
 | GXL | S905D, S905X, S905W, S905L, S905M2, S805X, S805Y |
 | GXM | S912 |
 | SM1 | S905X3, S905D3 |
-| TXLX | 962X, 962E |
+| ~~TXLX~~ | ~~962X~~, ~~962E~~ |
 
 ## Booting CoreELEC
 
