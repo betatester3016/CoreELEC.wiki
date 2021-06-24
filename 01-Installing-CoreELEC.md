@@ -55,7 +55,7 @@ Table 2 - Board reference & SoC status within CoreELEC development cycle
 | Latest (Matrix) | _Legacy_ (9.2.7) | ~~Retired~~ (sorry) |
 |:-----:|:-----:|:-----:|
 
-| FAMILY | SoC |
+| BOARD | SoC |
 |:-----|:-----|
 | AXG | A113X, A113D |
 | G12A | S905X2, S905D2 |
