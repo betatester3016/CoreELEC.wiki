@@ -66,14 +66,12 @@ Table 2 - Board reference & SoC status within CoreELEC development cycle
 
 | BOARD | SoC |
 |:-----|:-----|
-| ~~AXG~~ | ~~A113X~~, ~~A113D~~ |
-| G12A | S905X2, ~~S905D2~~ |
+| G12A | S905X2 |
 | G12B | S922X, A311D |
 | GXBB | _S905_, _S905H_, _S905M_ |
 | GXL | S905D, S905X, S905W, S905L, S905M2, S805X, S805Y |
 | GXM | _S912_ |
-| SM1 | S905X3, S905D3 |
-| ~~TXLX~~ | ~~962X~~, ~~962E~~ |
+| SM1 | S905X3 |
 
 ## Booting CoreELEC
 
