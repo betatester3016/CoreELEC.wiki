@@ -104,10 +104,10 @@ If CoreELEC does not respond as expected to an otherwise functional factory remo
 
 For devices with a VFD similar to the one in the picture above:
 
-* Proceed to [Arthur’s VFD Repository](https://github.com/arthur-liberman/vfd-configurations)
+* Proceed to the [VFD Repository](https://github.com/arthur-liberman/vfd-configurations)
 * Find a configuration that matches the device and rename it to vfd.conf
 * Ensure the file is saved in **RAW** format
-* Copy the vfd.conf file to the /storage/.config folder of the device
+* Copy the vfd.conf file to the /storage/.config/ folder of the device
 * Install the OpenVFD Service via the Kodi addon manager from the CoreELEC Repository
 * Reboot the device
 
