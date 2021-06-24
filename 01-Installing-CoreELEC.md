@@ -88,4 +88,4 @@ To boot CoreELEC for the first time, one the following techniques can be used:
 
 ## References
 
-(1) ensure boot media is compatible with device (eq: a 16Gb SD Card slot might be unable to boot a 32Gb SD Card). 8Gb should be recognized by the vast majority of Android TV Boxes.
+([1](https://github.com/betatester3016/CoreELEC/wiki/01-Installing-CoreELEC#preparation)) ensure boot media is compatible with device (eq: a 16Gb SD Card slot might be unable to boot a 32Gb SD Card). 8Gb should be recognized by the vast majority of Android TV Boxes.
